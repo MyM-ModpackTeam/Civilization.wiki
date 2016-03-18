@@ -31,3 +31,7 @@ to find out more you can go to mym.li/tokens which explains it in much better de
 Q8. **How do i make sure people dont take my stuff?**
 
 A8. on MYM we use a claim based system which will stop people from removing or takeing your equipment the majority of the system is based on using a golden shovel i would suggest you read up on it here http://docs.mym.li/en/latest/Knowledge_Base/griefprevention.html?highlight=claim
+
+Q9. Where can i build?
+
+A9. you can build in areas that are not claimed by another player or with in 3 chunks of a persons claim this allows everyone to have a bit of breathing space a good place to start in my opinion is about 500 - 1000 blocks out this is where most will build as this is far enough from spawn that it will take people a bit to get to there is also "warps" at spawn this allows you to TP 1500 blocks from spawn in any direction this allows you to build out of the way at time of writing this there is a lovely town developing at west spawn.
