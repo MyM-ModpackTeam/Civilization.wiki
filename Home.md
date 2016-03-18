@@ -1,5 +1,7 @@
 Welcome to the Civilization wiki!
 
+![](http://snag.gy/2EXfu.jpg)
+
 whats Civ about?
 here is the bases of the pack
 
