@@ -27,3 +27,7 @@ Q7. **How do i chunk load on the server?**
 
 A7. On the MYM server we have a special build plugin by the lovely development team that means that chunk loading uses tokens tokens can be got by voting and using /shop in game. 
 to find out more you can go to mym.li/tokens which explains it in much better detail
+
+Q8. **How do i make sure people dont take my stuff?**
+
+A8. on MYM we use a claim based system which will stop people from removing or takeing your equipment the majority of the system is based on using a golden shovel i would suggest you read up on it here http://docs.mym.li/en/latest/Knowledge_Base/griefprevention.html?highlight=claim
