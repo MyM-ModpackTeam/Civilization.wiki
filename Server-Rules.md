@@ -4,9 +4,11 @@
 
 
 **                   These are the only rules that will apply to Civilization,**
+*** ***
 **                          Those posted at mym.li/rules do not apply​**
-
+*** ***
 **                    Ignorance is no excuse! Do not try to game the rules!**
+*** ***
 **                  The rules may change without notice and consent at any time!​**
 
 
