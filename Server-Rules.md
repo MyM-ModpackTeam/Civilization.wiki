@@ -2,11 +2,13 @@
 #                            These are ONLY in effect for this modpack
 ​
 
+
 These are the only rules that will apply to Civilization,
 Those posted at mym.li/rules do not apply​
 
 Ignorance is no excuse! Do not try to game the rules!
 The rules may change without notice and consent at any time!​
+
 
 ### § PVP
 
@@ -42,12 +44,14 @@ As of this moment VooDoo poppets are allowed. This is under consideration to NOT
 The following are the basic rules common to all of MyM and still apply on Civilization
 ​
 
+
 ### § Playing together
 
 Insults as well as racism will not be tolerated.
 Try to remain friendly when talking to others.
 Staff (and their opinions) are to be respected.
 Scamming and artificial inflation is frowned upon.
+
 
 ### § Chat
 
@@ -57,6 +61,7 @@ Trading over a public channel is to be kept at a minimum.
 Advertising, no matter what, is not allowed.
 Requests towards Staff have to be submitted via /ticket or a private message.
 Bugs and griefing (or similar events) do not belong in the chat, use /ticket instead.
+
 
 ### § Anti-grief
 
@@ -70,6 +75,7 @@ Graves are covered in the above section
 Items which obviously belong to another player may not be destroyed or moved without permission.
 Usage of levers, buttons, beds (etc.) you don’t own isn´t permitted.
 
+
 ### § Anti-lag
 
 Do not pump lava straight from the nether, Use a sirwilli tank instead. (Ender Tank)
@@ -80,10 +86,12 @@ Hint: You can color the cables to prevent them from connecting
 Avoid high number of items lying on the ground (caused by open Pipes etc.)
 If you cost the server too many resources (CPU) we will not hesitate to undo your work.
 
+
 ### § Environment | World
 
 Builds resembeling racial or sexual induendos will result in a Ban
 If you decimate a forest for wood, please replant
+
 
 ### § Economy
 
@@ -92,17 +100,20 @@ Selling and sharing of endgame items is prohibited.
 Endgame list forthcomming
 ANYTHING requiring breeding. This includes Bees or Seeds
 
+
 ### § Client-Modification and Cheating
 
 Mods, Texture Packs or similar that would give you an advantage are strictly forbidden.
 X-Ray and Fly-Mods/Hacks mods/clients
 Bypassing server functions and restrictions, for example avoiding AFK-kick with an anti-AFK machine will not be tolerated.
 
+
 ### § Server
 
 You will not get lost items back. When they’re gone, they`re gone.
 Having multiple accounts as well as transferring money to new players for no real reason is not permitted.
 Abuseing bugs or exploits will be prosecuted.
+
 
 ### § Inactivity
 
