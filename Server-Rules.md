@@ -1,5 +1,5 @@
-                           Rules For Civilization PVP Modpack
-                           These are ONLY in effect for this modpack
+#                            Rules For Civilization PVP Modpack
+#                            These are ONLY in effect for this modpack
 ​
 
 These are the only rules that will apply to Civilization,
@@ -8,7 +8,7 @@ Those posted at mym.li/rules do not apply​
 Ignorance is no excuse! Do not try to game the rules!
 The rules may change without notice and consent at any time!​
 
-§ PVP
+### § PVP
 
 No Spawn camping
 This means no killing a player over and over at their spawn point
@@ -42,14 +42,14 @@ As of this moment VooDoo poppets are allowed. This is under consideration to NOT
 The following are the basic rules common to all of MyM and still apply on Civilization
 ​
 
-§ Playing together
+### § Playing together
 
 Insults as well as racism will not be tolerated.
 Try to remain friendly when talking to others.
 Staff (and their opinions) are to be respected.
 Scamming and artificial inflation is frowned upon.
 
-§ Chat
+### § Chat
 
 Only english is allowed in the public chat
 Spaming in any kind of way is prohibited.
@@ -58,7 +58,7 @@ Advertising, no matter what, is not allowed.
 Requests towards Staff have to be submitted via /ticket or a private message.
 Bugs and griefing (or similar events) do not belong in the chat, use /ticket instead.
 
-§ Anti-grief
+### § Anti-grief
 
 We don’t argue with griefers (grieferists)
 Unintentional griefing is to reported via /ticket immediately
@@ -70,7 +70,7 @@ Graves are covered in the above section
 Items which obviously belong to another player may not be destroyed or moved without permission.
 Usage of levers, buttons, beds (etc.) you don’t own isn´t permitted.
 
-§ Anti-lag
+### § Anti-lag
 
 Do not pump lava straight from the nether, Use a sirwilli tank instead. (Ender Tank)
 Do not overstate, this is a multiplayer environment and not singleplayer where no one else is affacted by your doings.
@@ -80,30 +80,30 @@ Hint: You can color the cables to prevent them from connecting
 Avoid high number of items lying on the ground (caused by open Pipes etc.)
 If you cost the server too many resources (CPU) we will not hesitate to undo your work.
 
-§ Environment | World
+### § Environment | World
 
 Builds resembeling racial or sexual induendos will result in a Ban
 If you decimate a forest for wood, please replant
 
-§ Economy
+### § Economy
 
 Refrain from overly high/low prices
 Selling and sharing of endgame items is prohibited.
 Endgame list forthcomming
 ANYTHING requiring breeding. This includes Bees or Seeds
 
-§ Client-Modification and Cheating
+### § Client-Modification and Cheating
 
 Mods, Texture Packs or similar that would give you an advantage are strictly forbidden.
 X-Ray and Fly-Mods/Hacks mods/clients
 Bypassing server functions and restrictions, for example avoiding AFK-kick with an anti-AFK machine will not be tolerated.
 
-§ Server
+### § Server
 
 You will not get lost items back. When they’re gone, they`re gone.
 Having multiple accounts as well as transferring money to new players for no real reason is not permitted.
 Abuseing bugs or exploits will be prosecuted.
 
-§ Inactivity
+### § Inactivity
 
 Claims might disappear after two weeks of inactivity and the ontime ranks after 4 weeks
