@@ -9,6 +9,7 @@ Ignorance is no excuse! Do not try to game the rules!
 The rules may change without notice and consent at any time!​
 
 § PVP
+
 No Spawn camping
 This means no killing a player over and over at their spawn point
 While not against the rules, please refrain from killing new players right outside of spawn
@@ -42,12 +43,14 @@ The following are the basic rules common to all of MyM and still apply on Civili
 ​
 
 § Playing together
+
 Insults as well as racism will not be tolerated.
 Try to remain friendly when talking to others.
 Staff (and their opinions) are to be respected.
 Scamming and artificial inflation is frowned upon.
 
 § Chat
+
 Only english is allowed in the public chat
 Spaming in any kind of way is prohibited.
 Trading over a public channel is to be kept at a minimum.
@@ -56,6 +59,7 @@ Requests towards Staff have to be submitted via /ticket or a private message.
 Bugs and griefing (or similar events) do not belong in the chat, use /ticket instead.
 
 § Anti-grief
+
 We don’t argue with griefers (grieferists)
 Unintentional griefing is to reported via /ticket immediately
 Negative behaviour (Griefing, Theft...) will not be tolerated
@@ -67,6 +71,7 @@ Items which obviously belong to another player may not be destroyed or moved wit
 Usage of levers, buttons, beds (etc.) you don’t own isn´t permitted.
 
 § Anti-lag
+
 Do not pump lava straight from the nether, Use a sirwilli tank instead. (Ender Tank)
 Do not overstate, this is a multiplayer environment and not singleplayer where no one else is affacted by your doings.
 Avoid complex redstone systems
@@ -76,24 +81,29 @@ Avoid high number of items lying on the ground (caused by open Pipes etc.)
 If you cost the server too many resources (CPU) we will not hesitate to undo your work.
 
 § Environment | World
+
 Builds resembeling racial or sexual induendos will result in a Ban
 If you decimate a forest for wood, please replant
 
 § Economy
+
 Refrain from overly high/low prices
 Selling and sharing of endgame items is prohibited.
 Endgame list forthcomming
 ANYTHING requiring breeding. This includes Bees or Seeds
 
 § Client-Modification and Cheating
+
 Mods, Texture Packs or similar that would give you an advantage are strictly forbidden.
 X-Ray and Fly-Mods/Hacks mods/clients
 Bypassing server functions and restrictions, for example avoiding AFK-kick with an anti-AFK machine will not be tolerated.
 
 § Server
+
 You will not get lost items back. When they’re gone, they`re gone.
 Having multiple accounts as well as transferring money to new players for no real reason is not permitted.
 Abuseing bugs or exploits will be prosecuted.
 
 § Inactivity
+
 Claims might disappear after two weeks of inactivity and the ontime ranks after 4 weeks
