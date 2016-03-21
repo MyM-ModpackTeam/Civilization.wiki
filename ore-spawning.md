@@ -1,4 +1,5 @@
-   copper {
+### ore spawning (direct from configs)
+    copper {
         I:chunk_chance=100
         S:dimensions=0 2-100000
         I:max_Y_level=128
